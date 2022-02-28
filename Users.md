@@ -51,4 +51,4 @@ The path is `/` for the default endpoint, whatever after it will be after the de
 | GET    |                 [return user with specified pk](./Users_get#get-user-with-pk)                  | /:pk\<integer\>                 |   auth    |
 | PUT    |             [change user with specified pk](./Users_put#update-user-with-given-pk)             | /:pk\<integer\>                 |   auth    |
 | PUT    | [change password of user with specified pk](./Users_put#update-password-of-user-with-given-pk) | /:pk\<integer\>/update-password |   auth    |
-| DELETE |                                 delete user with specified pk                                  | /:pk\<integer\>                 | auth, adm |
+| DELETE |           [delete user with specified pk](./Users_delete#delete-user-with-given-pk)            | /:pk\<integer\>                 | auth, adm |

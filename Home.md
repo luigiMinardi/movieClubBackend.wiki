@@ -16,6 +16,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   * [POST](Users_post)
   * [GET](./Users_get)
   * [PUT](./Users_put)
+  * [PUT](./Users_delete)
 
 ## Fields Acronyms dictionary
 
