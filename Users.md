@@ -1,3 +1,5 @@
+[Go to Home](./Home)
+
 Users, as the name implies, are the ones who will use our API and make changes through the endpoints.
 
 The users are separeted between `underages` and `adults` and between `normal users` (non admins) and `admins`.
