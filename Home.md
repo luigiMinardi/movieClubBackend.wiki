@@ -2,6 +2,18 @@
 
 Here we will show how each endpoint works, its responses and behaviors and who can access each of them.
 
+## Table of contents
+
+**Gettin Started**
+* [Home](./Home)
+  * [Fields Dictionary](./Home#fields-acronyms-dictionary)
+  * [Endpoints Dictionary](./Home#endpoints-acronyms-dictionary)
+
+**Endpoints**
+* [**Users**](./Users)
+  * [POST](Users_post)
+  * [GET](./Users_get)
+
 ## Fields Acronyms dictionary
 
 | field options |      term      |                                                             mean                                                              |

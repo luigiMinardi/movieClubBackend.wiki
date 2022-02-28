@@ -1,3 +1,5 @@
+[Return to Users](./Users)
+
 # Get all users
 
 Return all the users of the database.
@@ -5,7 +7,7 @@ Return all the users of the database.
 ##### Endpoint: `/`
 
 ##### Request:
-After being logged in, go to the [endpoint](#endpoint) and you'll get the response. 
+After being logged in, go to the [endpoint](#endpoint-) and you'll get the response. 
 
 > If you're using postman or insomnia to check the API remember to put the token of the logged user on the `header`, as `Authorization: Bearer <token>`.
 ##### Response Body:
@@ -18,7 +20,7 @@ After being logged in, go to the [endpoint](#endpoint) and you'll get the respon
 		"age": 20,
 		"surname": "User",
 		"email": "adult@gmail.com",
-		"nickname": "Jazir",
+		"nickname": "adult",
 		"password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
 		"isAdmin": true,
 		"createdAt": "2022-02-26T20:12:57.000Z",
@@ -30,7 +32,7 @@ After being logged in, go to the [endpoint](#endpoint) and you'll get the respon
 		"age": 7,
 		"surname": "User",
 		"email": "kid@gmail.com",
-		"nickname": "Jasir",
+		"nickname": "kid",
 		"password": "$2b$10$4hmHZZ5cRarCMU7Vsvxtx.MPYjV0LB7YJXnAK.28jvsXfOyH7SaFS",
 		"isAdmin": false,
 		"createdAt": "2022-02-26T20:18:37.000Z",
@@ -58,7 +60,7 @@ After being logged in, go to the [endpoint](#endpoint-pk) and you'll get the res
     "age": 20,
     "surname": "User",
     "email": "adult@gmail.com",
-    "nickname": "Jazir",
+    "nickname": "adult",
     "password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
     "isAdmin": true,
     "createdAt": "2022-02-26T20:12:57.000Z",

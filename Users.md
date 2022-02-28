@@ -1,10 +1,8 @@
-# Users
-
 Users, as the name implies, are the ones who will use our API and make changes through the endpoints.
 
 The users are separeted between `underages` and `adults` and between `normal users` (non admins) and `admins`.
 
-## User Fields
+# User Fields
 
 |    field    | field type |            field options            |
 | :---------: | :--------: | :---------------------------------: |
@@ -42,13 +40,13 @@ To see the expected response click on the function, you'll be redirected to the 
 
 The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/email` => `<path>:<port>/users/email`)
 
-| method |                 function                  | path                            |   check   |
-| :----- | :---------------------------------------: | :------------------------------ | :-------: |
-| POST   |              create new user              | /                               |           |
-| POST   |            find user by email             | /email                          |   auth    |
-| POST   |              login the user               | /login                          |           |
-| GET    |             [return all users](Users_get#get-all-users)              | /                               |   auth    |
-| GET    |       [return user with specified pk](./Users_get)       | /:pk\<integer\>                 |   auth    |
-| PUT    |       change user with specified pk       | /:pk\<integer\>                 |   auth    |
-| PUT    | change password of user with specified pk | /:pk\<integer\>/update-password |   auth    |
-| DELETE |       delete user with specified pk       | /:pk\<integer\>                 | auth, adm |
+| method |                           function                            | path                            |   check   |
+| :----- | :-----------------------------------------------------------: | :------------------------------ | :-------: |
+| POST   |        [create new user](./Users_post#create-new-user)        | /                               |           |
+| POST   |    [find user by email](Users_post#finding-user-by-email)     | /email                          |   auth    |
+| POST   |           [login the user](Users_post#login-a-user)           | /login                          |           |
+| GET    |          [return all users](Users_get#get-all-users)          | /                               |   auth    |
+| GET    | [return user with specified pk](./Users_get#get-user-with-pk) | /:pk\<integer\>                 |   auth    |
+| PUT    |                 change user with specified pk                 | /:pk\<integer\>                 |   auth    |
+| PUT    |           change password of user with specified pk           | /:pk\<integer\>/update-password |   auth    |
+| DELETE |                 delete user with specified pk                 | /:pk\<integer\>                 | auth, adm |

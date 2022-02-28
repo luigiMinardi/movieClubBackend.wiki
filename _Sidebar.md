@@ -5,4 +5,5 @@
 
 **Endpoints**
 * [**Users**](./Users)
+  * [POST](./Users_post)
   * [GET](./Users_get)
