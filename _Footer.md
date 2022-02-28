@@ -1,1 +1,1 @@
-[Home](./Home) | [Users](./Users)
+[Home](./Home) | [Users](./Users) | [Movies](./Movies)

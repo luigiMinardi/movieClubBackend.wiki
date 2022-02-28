@@ -9,3 +9,6 @@
   * [GET](./Users_get)
   * [PUT](./Users_put)
   * [DELETE](./Users_delete)
+* [**Movies**](./Movies)
+  * [POST](./Movies_post)
+  * [GET](./Movies_get)

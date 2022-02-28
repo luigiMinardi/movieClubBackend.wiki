@@ -17,6 +17,9 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   * [GET](./Users_get)
   * [PUT](./Users_put)
   * [PUT](./Users_delete)
+* [**Movies**](./Movies)
+  * [POST](./Movies_post)
+  * [GET](./Movies_get)
 
 ## Fields Acronyms dictionary
 
@@ -42,25 +45,15 @@ Here we will show how each endpoint works, its responses and behaviors and who c
 
 # TODO
 
-[] - Movies Endpoints
-
-[] - Orders Endpoints
-
-[] - Movie-DB Endpoints
+* [] - Movies Endpoints
+  * [x] - GET
+  * [x] - POST
+  * [ ] - PUT
+  * [ ] - DELETE
+* [] - Orders Endpoints
+* [] - Movie-DB Endpoints
 
 ## While the beautiful way of them is not made i'll mantain this table with the basic of their endpoints
-
-### Movies Endpoints
-The default endpoint is `<path>:<port>/movies`.
-| method |                                         function                                          | path            |   check   |
-| :----- | :---------------------------------------------------------------------------------------: | :-------------- | :-------: |
-| POST   |                                    add new movie to db                                    | /               | auth, adm |
-| GET    |                         return all movies that are not for adults                         | /               |           |
-| GET    |                return all adult movies with specified title and popularity                | /favorites      |   auth    |
-| GET    |                           return all movies that are for adults                           | /adult          | auth, +18 |
-| GET    | return movie with specified pk, if user is underage and movie for adult, return forbidden | /:pk\<integer\> |   auth    |
-| PUT    |                                     edit movie by pk                                      | /:pk\<integer\> | auth, adm |
-| DELETE |                                    delete movie by pk                                     | /:pk\<integer\> | auth, adm |
 
 ### Orders Endpoints
 The default endpoint is `<path>:<port>/orders`.
