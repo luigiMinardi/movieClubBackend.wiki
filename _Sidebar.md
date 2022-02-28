@@ -7,3 +7,4 @@
 * [**Users**](./Users)
   * [POST](./Users_post)
   * [GET](./Users_get)
+  * [PUT](./Users_put)

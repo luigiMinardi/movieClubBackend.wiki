@@ -27,7 +27,7 @@ After being logged in, go to the [endpoint](#endpoint-) and you'll get the respo
 		"updatedAt": "2022-02-26T20:14:11.000Z"
 	},
 	{
-		"id": 3,
+		"id": 2,
 		"name": "Underage",
 		"age": 7,
 		"surname": "User",
