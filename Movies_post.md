@@ -27,6 +27,6 @@ This endpoint need login.
 ###### Response code: `201`
 ```json
 {
-	"msg": "My Movie, created!"
+    "msg": "My Movie, created!"
 }
 ```

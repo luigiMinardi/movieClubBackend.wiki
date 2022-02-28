@@ -12,15 +12,15 @@ This endpoint need login.
 ##### Request Body:
 ```json
 {
-	"name": "User",
-	"surname": "Adult"
+    "name": "User",
+    "surname": "Adult"
 }
 ```
 ##### Response Body:
 ###### Response code: `200`
 ```json
 {
-	"msg": "User with id 1 was updated."
+    "msg": "User with id 1 was updated."
 }
 ```
 
@@ -36,8 +36,8 @@ This endpoint need login.
 ##### Request Body:
 ```json
 {
-	"oldPassword": "1234",
-	"newPassword": "1324"
+    "oldPassword": "1234",
+    "newPassword": "1324"
 }
 ```
 ##### Response Body:

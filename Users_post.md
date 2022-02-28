@@ -17,7 +17,7 @@ Create a new user on the database.
 	"nickname": "adult",
 	"email": "adult@gmail.com",
 	"password": "1234",
-    "isAdmin": true
+	"isAdmin": true
 }
 ```
 ##### Response Body:
@@ -68,16 +68,16 @@ This endpoint need login.
 ###### Response code: `200`
 ```json
 {
-    "id": 1,
-    "name": "Adult",
-    "age": 20,
-    "surname": "User",
-    "email": "adult@gmail.com",
-    "nickname": "adult",
-    "password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
-    "isAdmin": true,
-    "createdAt": "2022-02-26T20:12:57.000Z",
-    "updatedAt": "2022-02-26T20:14:11.000Z"
+	"id": 1,
+	"name": "Adult",
+	"age": 20,
+	"surname": "User",
+	"email": "adult@gmail.com",
+	"nickname": "adult",
+	"password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
+	"isAdmin": true,
+	"createdAt": "2022-02-26T20:12:57.000Z",
+	"updatedAt": "2022-02-26T20:14:11.000Z"
 }
 ```
 
@@ -100,15 +100,15 @@ Do the login of a user registered before on the api.
 {
 	"user": {
 		"id": 1,
-        "name": "Adult",
-        "age": 20,
-        "surname": "User",
-        "email": "adult@gmail.com",
-        "nickname": "adult",
-        "password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
-        "isAdmin": true,
-        "createdAt": "2022-02-26T20:12:57.000Z",
-        "updatedAt": "2022-02-26T20:14:11.000Z"
+		"name": "Adult",
+		"age": 20,
+		"surname": "User",
+		"email": "adult@gmail.com",
+		"nickname": "adult",
+		"password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
+		"isAdmin": true,
+		"createdAt": "2022-02-26T20:12:57.000Z",
+		"updatedAt": "2022-02-26T20:14:11.000Z"
 	},
 	"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoxLCJuYW1lIjoiSmFpciIsImFnZSI6MTksInN1cm5hbWUiOiJEYSBTaWx2YSIsImVtYWlsIjoiamF6YW9AZ21haWwuY29tIiwibmlja25hbWUiOiJKYXppciIsInBhc3N3b3JkIjoiJDJiJDEwJGVoQTFIUVpoejRrNmNscy43aVViNC5mekNQYkdpRDM3L0NQdFBtS1BUTkRlamN1V3VYTlhxIiwiaXNBZG1pbiI6dHJ1ZSwiY3JlYXRlZEF0IjoiMjAyMi0wMi0yNlQyMDoxMjo1Ny4wMDBaIiwidXBkYXRlZEF0IjoiMjAyMi0wMi0yNlQyMDoxNDoxMS4wMDBaIn0sImlhdCI6MTY0NTk3ODU1MSwiZXhwIjoxNjQ2MDY0OTUxfQ.gA1vouJPUbDWQYPRRKYwdQRoN4_-f0Adx1oVrVefJy0"
 }

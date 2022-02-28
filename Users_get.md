@@ -55,15 +55,15 @@ After being logged in, go to the [endpoint](#endpoint-pk) and you'll get the res
 ###### Response code: `200`
 ```json
 {
-    "id": 1,
-    "name": "Adult",
-    "age": 20,
-    "surname": "User",
-    "email": "adult@gmail.com",
-    "nickname": "adult",
-    "password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
-    "isAdmin": true,
-    "createdAt": "2022-02-26T20:12:57.000Z",
-    "updatedAt": "2022-02-26T20:14:11.000Z"
+	"id": 1,
+	"name": "Adult",
+	"age": 20,
+	"surname": "User",
+	"email": "adult@gmail.com",
+	"nickname": "adult",
+	"password": "$2b$10$ehA1HQZhz4k6cls.7iUb4.fzCPbGiD37/CPtPmKPTNDejcuWuXNXq",
+	"isAdmin": true,
+	"createdAt": "2022-02-26T20:12:57.000Z",
+	"updatedAt": "2022-02-26T20:14:11.000Z"
 }
 ```

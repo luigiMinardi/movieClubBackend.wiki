@@ -13,28 +13,28 @@ Go to the [endpoint](#endpoint-) and you'll get the response.
 ###### Response code: `200`
 ```json
 [
-	{
-		"id": 1,
+    {
+        "id": 1,
         "title": "My Movie",
         "description": "This is a movie",
         "adult": true,
         "popularity": 7,
         "image": "http:/your.site/image-folder/any.jpg",
         "date": "2022-02-24 15:42:47",
-		"createdAt": "2022-02-26T22:29:05.000Z",
-		"updatedAt": "2022-02-26T22:29:05.000Z"
-	},
-	{
-		"id": 2,
-		"title": "My SFW Movie",
+        "createdAt": "2022-02-26T22:29:05.000Z",
+        "updatedAt": "2022-02-26T22:29:05.000Z"
+    },
+    {
+        "id": 2,
+        "title": "My SFW Movie",
         "description": "This is a movie for the family",
         "adult": false,
         "popularity": 7,
         "image": "http:/your.site/image-folder/any.jpg",
         "date": "2022-02-24 15:42:47",
-		"createdAt": "2022-02-26T20:18:37.000Z",
-		"updatedAt": "2022-02-26T20:18:37.000Z"
-	}
+        "createdAt": "2022-02-26T20:18:37.000Z",
+        "updatedAt": "2022-02-26T20:18:37.000Z"
+    }
 ]
 ```
 
@@ -63,17 +63,17 @@ All the fields needs to exists on the database.
 ###### Response code: `200`
 ```json
 [
-	{
-		"id": 1,
+    {
+        "id": 1,
         "title": "My Movie",
         "description": "This is a movie",
         "adult": true,
         "popularity": 7,
         "image": "http:/your.site/image-folder/any.jpg",
         "date": "2022-02-24 15:42:47",
-		"createdAt": "2022-02-26T22:29:05.000Z",
-		"updatedAt": "2022-02-26T22:29:05.000Z"
-	}
+        "createdAt": "2022-02-26T22:29:05.000Z",
+        "updatedAt": "2022-02-26T22:29:05.000Z"
+    }
 ]
 ```
 
@@ -92,28 +92,28 @@ After being logged in, go to the [endpoint](#endpoint-adult) and you'll get the 
 ###### Response code: `200`
 ```json
 [
-	{
-		"id": 1,
+    {
+        "id": 1,
         "title": "My Movie",
         "description": "This is a movie",
         "adult": true,
         "popularity": 7,
         "image": "http:/your.site/image-folder/any.jpg",
         "date": "2022-02-24 15:42:47",
-		"createdAt": "2022-02-26T22:29:05.000Z",
-		"updatedAt": "2022-02-26T22:29:05.000Z"
-	},
-	{
-		"id": 3,
-		"title": "One NSFW Movie",
+        "createdAt": "2022-02-26T22:29:05.000Z",
+        "updatedAt": "2022-02-26T22:29:05.000Z"
+    },
+    {
+        "id": 3,
+        "title": "One NSFW Movie",
         "description": "This is a movie for the lewds",
         "adult": true,
         "popularity": 7,
         "image": "http:/your.site/image-folder/any.jpg",
         "date": "2022-02-24 15:42:47",
-		"createdAt": "2022-02-26T20:18:37.000Z",
-		"updatedAt": "2022-02-26T20:18:37.000Z"
-	}
+        "createdAt": "2022-02-26T20:18:37.000Z",
+        "updatedAt": "2022-02-26T20:18:37.000Z"
+    }
 ]
 ```
 
