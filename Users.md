@@ -47,8 +47,8 @@ The path is `/` for the default endpoint, whatever after it will be after the de
 | POST   |              create new user              | /                               |           |
 | POST   |            find user by email             | /email                          |   auth    |
 | POST   |              login the user               | /login                          |           |
-| GET    |             return all users              | /                               |   auth    |
-| GET    |       return user with specified pk       | /:pk\<integer\>                 |   auth    |
+| GET    |             [return all users](Users_get#get-all-users)              | /                               |   auth    |
+| GET    |       [return user with specified pk](./Users_get)       | /:pk\<integer\>                 |   auth    |
 | PUT    |       change user with specified pk       | /:pk\<integer\>                 |   auth    |
 | PUT    | change password of user with specified pk | /:pk\<integer\>/update-password |   auth    |
 | DELETE |       delete user with specified pk       | /:pk\<integer\>                 | auth, adm |
