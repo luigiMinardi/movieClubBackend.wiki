@@ -2,7 +2,7 @@
 
 # Update user with given pk
 
-Change data of user with specified pk
+Change data of user with specified pk. You can pass all the fields or just the fields you want to change.
 
 ##### Endpoint: `/:pk`
 

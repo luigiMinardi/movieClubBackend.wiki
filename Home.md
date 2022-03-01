@@ -31,6 +31,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   * [GET](./Movies_get)
 
 ## Fields Acronyms dictionary
+Those Acronyms are used on the `field options` column of the table (drawed in the documentation) that explain the fields of the tables (of the database).
 
 | field options |      term      |                                                             mean                                                              |
 | :-----------: | :------------: | :---------------------------------------------------------------------------------------------------------------------------: |
@@ -44,13 +45,14 @@ Here we will show how each endpoint works, its responses and behaviors and who c
 |    hashed     |   encrypted    |                                        the value of the field is encrypted by the api                                         |
 
 ## Endpoints Acronyms dictionary
+Those Acronyms are used on the `path` and `check` columns of the tables that explain the endpoints.
 
 |      option      |                                                           behavior                                                           |
 | :--------------: | :--------------------------------------------------------------------------------------------------------------------------: |
 |       auth       |                           check if the user token is valid, if so, allows user to access endpoint                            |
 |       adm        |                              check if the user is admin, if so, allows user to access endpoint                               |
 |       +18        |                                check if user is adult, if so, allows user to access endpoint                                 |
-| :\<val\>\<type\> | endpoint with param, the param name and type may vary, the type isn't passed when using, it's just for explain the bahaviour |
+| :\<val\>\<type\> | endpoint with `param`, the param name and type may vary, **the type isn't passed when using**, it's just for explain the bahaviour |
 
 # TODO
 
