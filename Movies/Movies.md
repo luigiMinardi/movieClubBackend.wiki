@@ -42,5 +42,5 @@ The path is `/` for the default endpoint, whatever after it will be after the de
 | GET    | [return all adult movies with specified title and popularity](./Movies_get#get-all-adult-movies-with-title-and-popularity) | /favorites      |   auth    |
 | GET    |                         [return all movies that are for adults](./Movies_get#get-all-adult-movies)                         | /adult          | auth, +18 |
 | GET    |  [return movie with specified pk, if user is underage and movie for adult, return forbidden](./Movies_get#get-one-movie)   | /:pk\<integer\> |   auth    |
-| PUT    |                                                      [edit movie by pk](./Movies_put)                                                      | /:pk\<integer\> | auth, adm |
-| DELETE |                                                     delete movie by pk                                                     | /:pk\<integer\> | auth, adm |
+| PUT    |                                                      [edit movie by pk](./Movies_put#update-movie-with-given-pk)                                                      | /:pk\<integer\> | auth, adm |
+| DELETE |                                                     [delete movie by pk](./Movies_delete#delete-movie-with-given-pk)                                                     | /:pk\<integer\> | auth, adm |
