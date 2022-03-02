@@ -33,7 +33,7 @@ Example: `http://localhost:3000/movies`, `path` is `http://localhost`, `port` is
 
 To see the expected response click on the function, you'll be redirected to the page that specifies its behavior.
 
-The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/email` => `<path>:<port>/movies/email`)
+The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/favorites` => `<path>:<port>/movies/favorites`)
 
 | method |                                                          function                                                          | path            |   check   |
 | :----- | :------------------------------------------------------------------------------------------------------------------------: | :-------------- | :-------: |
@@ -42,5 +42,5 @@ The path is `/` for the default endpoint, whatever after it will be after the de
 | GET    | [return all adult movies with specified title and popularity](./Movies_get#get-all-adult-movies-with-title-and-popularity) | /favorites      |   auth    |
 | GET    |                         [return all movies that are for adults](./Movies_get#get-all-adult-movies)                         | /adult          | auth, +18 |
 | GET    |  [return movie with specified pk, if user is underage and movie for adult, return forbidden](./Movies_get#get-one-movie)   | /:pk\<integer\> |   auth    |
-| PUT    |                                                      edit movie by pk                                                      | /:pk\<integer\> | auth, adm |
+| PUT    |                                                      [edit movie by pk](./Movies_put)                                                      | /:pk\<integer\> | auth, adm |
 | DELETE |                                                     delete movie by pk                                                     | /:pk\<integer\> | auth, adm |

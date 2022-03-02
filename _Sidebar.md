@@ -1,23 +1,38 @@
 **Gettin Started**
+
+[![Installing](https://img.shields.io/badge/-Installation-brightgreen)](https://github.com/luigiMinardi/movieClubBackend#installing)
 * [Home](./Home)
   * [Fields Dictionary](./Home#fields-acronyms-dictionary)
   * [Endpoints Dictionary](./Home#endpoints-acronyms-dictionary)
-
+---
 **Endpoints**
 * [**Users**](./Users)
-  * [POST](./Users_post)
+  <details>
+  <summary> <a href="./Users_post">POST</a></summary>
+
     * [Create New User](./Users_post#creating-one-normal-user)
     * [Create Admin User](./Users_post#creating-one-admin)
     * [Find user by Email](./Users_post#finding-user-by-email)
     * [Login user](./Users_post#login-a-user)
-  * [GET](./Users_get)
+  </details>
+  <details>
+  <summary> <a href="./Users_get">GET</a></summary>
+
     * [Return all users](./Users_get#get-all-users)
     * [Return user by pk](./Users_get#get-user-with-pk)
-  * [PUT](./Users_put)
+  </details>
+  <details>
+  <summary> <a href="./Users_put">PUT</a></summary>
+  
     * [Update user by pk](./Users_put#update-user-with-given-pk)
     * [Update user password by pk](./Users_put#update-password-of-user-with-given-pk)
-  * [DELETE](./Users_delete)
+  </details>
+  <details>
+  <summary> <a href="./Users_delete">DELETE</a></summary>
+
     * [Remove user by pk](./Users_delete#delete-user-with-given-pk)
+  </details>
+
 * [**Movies**](./Movies)
   * [POST](./Movies_post)
   * [GET](./Movies_get)
