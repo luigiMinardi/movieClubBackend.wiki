@@ -13,7 +13,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   * [Endpoints Dictionary](./Home#endpoints-acronyms-dictionary)
 ---
 🚩 **Endpoints**
-* [**Users**](./Users)
+* [**Users**](./Users) 👥
   <details><summary><a href="./Users_post">POST</a></summary>
 
     * [Create New User](./Users_post#creating-one-normal-user)
@@ -39,7 +39,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
     * [Remove user by pk](./Users_delete#delete-user-with-given-pk)
   </details>
 
-* [**Movies**](./Movies)
+* [**Movies**](./Movies) 🎬️
   <details><summary><a href="./Movies_post">POST</a></summary>
 
     * [Create new movie](./Movies_post#create-new-movie)
@@ -50,7 +50,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
     * [Return all movies](./Movies_get#get-all-movies)
     * [Return all adult movies](./Movies_get#get-all-adult-movies)
     * [Return movie by pk](./Movies_get#get-one-movie)
-    * [Return popualar adult movies with given title](./Movies_get#get-all-adult-movies-with-title-and-popularity)
+    * [Return popular adult movies with given title](./Movies_get#get-all-adult-movies-with-title-and-popularity)
   </details>
 
   <details><summary><a href="./Movies_put">PUT</a></summary>
@@ -61,6 +61,24 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   <details><summary><a href="./Movies_delete">DELETE</a></summary>
 
     * [Remove movie by pk](./Movies_delete#delete-movie-with-given-pk)
+  </details>
+
+* [**Orders**](./Orders) 🧾
+  <details><summary><a href="./Orders_post">POST</a></summary>
+
+    * [Create new order](./Orders_post#create-new-order)
+  </details>
+
+  <details><summary><a href="./Orders_get">GET</a></summary>
+
+    * [Return all orders](./Orders_get#get-all-orders)
+    * [Return order by pk](./Orders_get#get-order-with-given-pk)
+    * [Return popular orders](./Orders_get#get-orders-with-rating--6)
+  </details>
+
+  <details><summary><a href="./Orders_delete">DELETE</a></summary>
+
+    * [Remove order by pk](./Orders_delete#delete-order-with-given-pk)
   </details>
 ---
 
@@ -92,25 +110,11 @@ Those Acronyms are used on the `path` and `check` columns of the tables that exp
 # TODO
 
 * [x] - Movies Endpoints
-* [ ] - Orders Endpoints
-  * [ ] - GET
-  * [ ] - POST
-  * [ ] - DELETE
+* [x] - Orders Endpoints
 * [ ] - Movie-DB Endpoints
+  * [ ] - GET
 
 ## While the beautiful way of them is not made i'll mantain this table with the basic of their endpoints
-
-### Orders Endpoints
-The default endpoint is `<path>:<port>/orders`.
-| method |             function              | path            |   check   |
-| :----- | :-------------------------------: | :-------------- | :-------: |
-| POST   |        [add new order to db](./Orders_post#create-new-order)        | /               |   auth    |
-| GET    |     [return all orders from db](./Orders_get#get-all-orders)     | /               | auth, adm |
-| GET    | [return all orders with rating > 6](./Orders_get#get-orders-with-rating--6) | /top-rated      | auth, adm |
-| GET    |  [return order with specified pk](./Orders_get#get-order-with-given-pk)   | /:pk\<integer\> |   auth    |
-| DELETE |        delete order by pk         | /:pk\<integer\> |   auth    |
-
-I didn't added PUT option since I don't think is something that need to be done.
 
 ### Movie Database Endpoints
 The default endpoint is `<path>:<port>/movie-db`.

@@ -6,7 +6,7 @@
   * [Endpoints Dictionary](./Home#endpoints-acronyms-dictionary)
 ---
 🚩 **Endpoints**
-* [**Users**](./Users)
+* [**Users**](./Users) 👥
   <details><summary><a href="./Users_post">POST</a></summary>
 
     * [Create New User](./Users_post#creating-one-normal-user)
@@ -32,7 +32,7 @@
     * [Remove user by pk](./Users_delete#delete-user-with-given-pk)
   </details>
 
-* [**Movies**](./Movies)
+* [**Movies**](./Movies) 🎬️
   <details><summary><a href="./Movies_post">POST</a></summary>
 
     * [Create new movie](./Movies_post#create-new-movie)
@@ -43,7 +43,7 @@
     * [Return all movies](./Movies_get#get-all-movies)
     * [Return all adult movies](./Movies_get#get-all-adult-movies)
     * [Return movie by pk](./Movies_get#get-one-movie)
-    * [Return popualar adult movies with given title](./Movies_get#get-all-adult-movies-with-title-and-popularity)
+    * [Return popular adult movies with given title](./Movies_get#get-all-adult-movies-with-title-and-popularity)
   </details>
 
   <details><summary><a href="./Movies_put">PUT</a></summary>
@@ -54,5 +54,23 @@
   <details><summary><a href="./Movies_delete">DELETE</a></summary>
 
     * [Remove movie by pk](./Movies_delete#delete-movie-with-given-pk)
+  </details>
+
+* [**Orders**](./Orders) 🧾
+  <details><summary><a href="./Orders_post">POST</a></summary>
+
+    * [Create new order](./Orders_post#create-new-order)
+  </details>
+
+  <details><summary><a href="./Orders_get">GET</a></summary>
+
+    * [Return all orders](./Orders_get#get-all-orders)
+    * [Return order by pk](./Orders_get#get-order-with-given-pk)
+    * [Return popular orders](./Orders_get#get-orders-with-rating--6)
+  </details>
+
+  <details><summary><a href="./Orders_delete">DELETE</a></summary>
+
+    * [Remove order by pk](./Orders_delete#delete-order-with-given-pk)
   </details>
 ---

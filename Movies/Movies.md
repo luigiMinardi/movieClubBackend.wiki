@@ -1,6 +1,6 @@
 [Go to Home](./Home)
 
-Movies, as the name implies, are the movies that are in our database and you can access through our API and make changes through the endpoints.
+Movies, as the name implies, are the movies that are in our database and you can access them through our API endpoints.
 
 # Movies Fields
 
