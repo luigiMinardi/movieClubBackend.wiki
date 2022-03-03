@@ -2,7 +2,11 @@
 
 To see the instalation of the api check the [README](https://github.com/luigiMinardi/movieClubBackend#movieclubbackend).
 
-Here we will show how each endpoint works, its responses and behaviors and who can access each of them.
+To use the deployed API, the base endpoint is `https://lug-movie-club.herokuapp.com`. When you see `<path>:<port>` on the documentation just think of it at the base endpoint.
+
+Here we will show how each endpoint works, its responses and behaviors and who can access each of them. 
+
+I personally recommend you to take a look at this page and the installation (if willing to using locally) at README before start using the endpoints.
 
 ## Table of contents
 
