@@ -1,6 +1,6 @@
 # Welcome to the movieClubBackend documentation!
-
-> **CONGRATULATIONS! You discovered a not so secred endpoint of our API and/or a not so secret page of our documentation.**
+**CONGRATULATIONS!**
+> **You discovered a not so secret endpoint of our API and/or a not so secret page of our documentation.**
 >
 >This page is set to be the default redirect when you access the root endpoint of the API. That means that if you go to `/` you get here!.
 >
