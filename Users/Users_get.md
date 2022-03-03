@@ -40,7 +40,7 @@ After being logged in, go to the [endpoint](#endpoint-) and you'll get the respo
 	}
 ]
 ```
-# Get user with pk
+# Get user with given pk
 
 Return the user with the passed pk.
 

@@ -25,7 +25,7 @@ Here we will show how each endpoint works, its responses and behaviors and who c
   <details><summary><a href="./Users_get">GET</a></summary>
 
     * [Return all users](./Users_get#get-all-users)
-    * [Return user by pk](./Users_get#get-user-with-pk)
+    * [Return user by pk](./Users_get#get-user-with-given-pk)
   </details>
 
   <details><summary><a href="./Users_put">PUT</a></summary>
@@ -91,13 +91,12 @@ Those Acronyms are used on the `path` and `check` columns of the tables that exp
 
 # TODO
 
-* [] - Movies Endpoints
-  * [x] - GET
-  * [x] - POST
-  * [ ] - PUT
+* [x] - Movies Endpoints
+* [ ] - Orders Endpoints
+  * [ ] - GET
+  * [ ] - POST
   * [ ] - DELETE
-* [] - Orders Endpoints
-* [] - Movie-DB Endpoints
+* [ ] - Movie-DB Endpoints
 
 ## While the beautiful way of them is not made i'll mantain this table with the basic of their endpoints
 
@@ -105,15 +104,15 @@ Those Acronyms are used on the `path` and `check` columns of the tables that exp
 The default endpoint is `<path>:<port>/orders`.
 | method |             function              | path            |   check   |
 | :----- | :-------------------------------: | :-------------- | :-------: |
-| POST   |        add new order to db        | /               |   auth    |
-| GET    |     return all orders from db     | /               | auth, adm |
-| GET    | return all orders with rating > 6 | /top-rated      | auth, adm |
-| GET    |  return order with specified pk   | /:pk\<integer\> |   auth    |
+| POST   |        [add new order to db](./Orders_post#create-new-order)        | /               |   auth    |
+| GET    |     [return all orders from db](./Orders_get#get-all-orders)     | /               | auth, adm |
+| GET    | [return all orders with rating > 6](./Orders_get#get-orders-with-rating--6) | /top-rated      | auth, adm |
+| GET    |  [return order with specified pk](./Orders_get#get-order-with-given-pk)   | /:pk\<integer\> |   auth    |
 | DELETE |        delete order by pk         | /:pk\<integer\> |   auth    |
 
 I didn't added PUT option since I don't think is something that need to be done.
 
-### Orders Endpoints
+### Movie Database Endpoints
 The default endpoint is `<path>:<port>/movie-db`.
 | method |                           function                           | path                       |  query param  |
 | :----- | :----------------------------------------------------------: | :------------------------- | :-----------: |

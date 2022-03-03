@@ -18,7 +18,7 @@
   <details><summary><a href="./Users_get">GET</a></summary>
 
     * [Return all users](./Users_get#get-all-users)
-    * [Return user by pk](./Users_get#get-user-with-pk)
+    * [Return user by pk](./Users_get#get-user-with-given-pk)
   </details>
 
   <details><summary><a href="./Users_put">PUT</a></summary>
