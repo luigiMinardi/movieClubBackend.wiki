@@ -9,6 +9,8 @@
 >Example: `localhost:3000` or `localhost:3000/`
 >
 >If you have come from the deployed api the endpoint was: `https://lug-movie-club.herokuapp.com` or `https://lug-movie-club.herokuapp.com/`
+
+> You also can get here if you put some endpoint wrongly, like (`/user` instead of `/users`).
 ---
 
 To see the instalation of the api check the [README](https://github.com/luigiMinardi/movieClubBackend#movieclubbackend). 
