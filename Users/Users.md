@@ -17,7 +17,7 @@ The users are separeted between `underages` and `adults` and between `normal use
 | `password`  |   string   |              `hashed`               |
 |  `isAdmin`  |  boolean   |            `dft<false>`             |
 | `createdAt` |    date    |           `!null`, `auto`           |
-| `createdAt` |    date    |           `!null`, `auto`           |
+| `updatedAt` |    date    |           `!null`, `auto`           |
 
 ### Unique fields
 The `email` and the `nickname` of the users are unique so you can't have two users with the same of any of these two fields.
@@ -40,7 +40,7 @@ Example: `http://localhost:3000/users`, `path` is `http://localhost`, `port` is 
 
 To see the expected response click on the function, you'll be redirected to the page that specifies its behavior.
 
-The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/email` => `<path>:<port>/users/email`)
+The path `/` is for the default endpoint, whatever after it will be after the default endpoint (`/email` => `<path>:<port>/users/email`)
 
 | method |                                            function                                            | path                            |   check   |
 | :----- | :--------------------------------------------------------------------------------------------: | :------------------------------ | :-------: |

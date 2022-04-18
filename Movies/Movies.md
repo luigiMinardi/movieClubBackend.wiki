@@ -14,7 +14,7 @@ Movies, as the name implies, are the movies that are in our database and you can
 |    `image`    |   string   |                                     |
 |    `date`     |   string   |                                     |
 |  `createdAt`  |    date    |           `!null`, `auto`           |
-|  `createdAt`  |    date    |           `!null`, `auto`           |
+|  `updatedAt`  |    date    |           `!null`, `auto`           |
 
 ### Unique fields
 The `title` of the movies table are unique so you can't have two movies with the same title.
@@ -33,7 +33,7 @@ Example: `http://localhost:3000/movies`, `path` is `http://localhost`, `port` is
 
 To see the expected response click on the function, you'll be redirected to the page that specifies its behavior.
 
-The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/favorites` => `<path>:<port>/movies/favorites`)
+The path `/` is for the default endpoint, whatever after it will be after the default endpoint (`/favorites` => `<path>:<port>/movies/favorites`)
 
 | method |                                                          function                                                          | path            |   check   |
 | :----- | :------------------------------------------------------------------------------------------------------------------------: | :-------------- | :-------: |

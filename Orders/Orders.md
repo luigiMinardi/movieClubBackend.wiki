@@ -12,7 +12,7 @@ Orders are the orders that the Users had made, in other words, the Movies that t
 |  `userId`   |  integer   |            `!null`, `fk`            |
 |   `date`    |    date    |               `!null`               |
 | `createdAt` |    date    |           `!null`, `auto`           |
-| `createdAt` |    date    |           `!null`, `auto`           |
+| `updatedAt` |    date    |           `!null`, `auto`           |
 
 
 ### Foreign Keys
@@ -29,7 +29,7 @@ Example: `http://localhost:3000/orders`, `path` is `http://localhost`, `port` is
 
 To see the expected response click on the function, you'll be redirected to the page that specifies its behavior.
 
-The path is `/` for the default endpoint, whatever after it will be after the default endpoint (`/top-rated` => `<path>:<port>/orders/top-rated`)
+The path `/` is for the default endpoint, whatever after it will be after the default endpoint (`/top-rated` => `<path>:<port>/orders/top-rated`)
 
 | method |                                  function                                   | path            |   check   |
 | :----- | :-------------------------------------------------------------------------: | :-------------- | :-------: |
